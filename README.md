@@ -36,8 +36,7 @@ You need Python installed (Python 3.8+ is recommended).
 
 If you haven't already, clone this repository to your local machine:
 
-git clone [https://github.com/CoderAD4/AI_Proj.git](https://github.com/CoderAD4/AI_Proj.git)
-cd AI_Proj
+git clone (https://github.com/SachinVP05/AI-Stock-Trend-Predictor.git)
 
 
 2. Create and Activate Virtual Environment
